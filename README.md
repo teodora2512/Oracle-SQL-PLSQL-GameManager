@@ -45,4 +45,4 @@ Sistemul generează rapoarte avansate utilizând tehnici de interogare performan
 4.  Rulați interogările de test pentru a valida rapoartele.
 
 ---
-© 2026 - Proiect dezvoltat de **Oțelariu Teodora**
+© 2025 - Proiect dezvoltat de **Oțelariu Teodora**
